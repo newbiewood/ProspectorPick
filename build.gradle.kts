@@ -11,7 +11,7 @@ plugins {
 }
 
 // Project properties
-group = "rfg.examplemod"
+group = "rfg.prospectorpick"
 version = "1.0.0"
 
 // Set the toolchain version to decouple the Java we run Gradle with from the Java used to compile and run the mod
@@ -37,7 +37,7 @@ minecraft {
   injectedTags.put("VERSION", project.version)
 
   // If you need the old replaceIn mechanism, prefer the injectTags task because it doesn't inject a javac plugin.
-  // tagReplacementFiles.add("RfgExampleMod.java")
+  // tagReplacementFiles.add("ProspectorPick.java")
 
   // Enable assertions in the mod's package when running the client or server
   extraRunJvmArguments.add("-ea:${project.group}")
@@ -49,7 +49,7 @@ minecraft {
   groupsToExcludeFromAutoReobfMapping.addAll("com.diffplug", "com.diffplug.durian", "net.industrial-craft")
 }
 
-// Generates a class named rfg.examplemod.Tags with the mod version in it, you can find it at
+// Generates a class named rfg.prospectorpick.Tags with the mod version in it, you can find it at
 tasks.injectTags.configure {
   outputClassName.set("${project.group}.Tags")
 }

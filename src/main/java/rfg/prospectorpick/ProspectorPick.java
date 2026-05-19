@@ -1,4 +1,4 @@
-package rfg.examplemod;
+package rfg.prospectorpick;
 
 import cpw.mods.fml.common.Mod;
 import cpw.mods.fml.common.event.FMLInitializationEvent;
@@ -10,10 +10,10 @@ import net.minecraft.item.ItemStack;
 import net.minecraft.item.Item;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
-import rfg.examplemod.item.ItemGeoPickaxe;
+import rfg.prospectorpick.item.ItemGeoPickaxe;
 
 @Mod(modid = "prospectorpick", name = "Prospector Pick", version = Tags.VERSION)
-public class RfgExampleMod {
+public class ProspectorPick {
 
     public static final Logger LOGGER = LogManager.getLogger("prospectorpick");
 
