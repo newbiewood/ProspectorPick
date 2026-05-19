@@ -1,0 +1,7 @@
+item.geoPickaxe.name=Prospector Pick
+
+chat.prospectorpick.start=--- Start Geological Scan (X:%d, Z:%d) ---
+chat.prospectorpick.entry=- %s : Y %d to %d
+chat.prospectorpick.end=--- Scan Finished ---
+chat.prospectorpick.empty=No special rock layers detected below.
+chat.prospectorpick.error=An error occurred during scanning. Please contact an administrator.

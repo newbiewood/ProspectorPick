@@ -1,0 +1,7 @@
+item.geoPickaxe.name=地质勘探镐
+
+chat.prospectorpick.start=--- 开始地质探测 (X:%d, Z:%d) ---
+chat.prospectorpick.entry=- %s : Y %d 到 %d
+chat.prospectorpick.end=--- 探测结束 ---
+chat.prospectorpick.empty=未在下方发现任何特殊的岩石层。
+chat.prospectorpick.error=探测时发生错误，请联系管理员。

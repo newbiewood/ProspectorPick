@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "prospectorpick",
+    "name": "Prospector Pick",
+    "version": "${modVersion}",
+    "mcversion": "1.7.10",
+    "description": "A geological pickaxe mod to scan rock layers.",
+    "url": "",
+    "credits": "",
+    "authorList": ["newbiewood"],
+    "dependencies": []
+  }
+]
